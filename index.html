@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The portfolio of John Carlo M. Jucay, a Computer Technology student interested in web development and computer systems.">
+  <title>John Carlo Jucay | IT Portfolio</title>
+  <style>
+    :root{--ink:#192535;--muted:#637284;--paper:#f6f8f8;--white:#fff;--green:#236b5a;--pale:#e0eee8;--line:#dce5e3;--dark:#142d2a;--shadow:0 16px 45px rgba(23,54,47,.06)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit}button{font:inherit}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.site-header{background:rgba(246,248,248,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{text-decoration:none;font-weight:800;letter-spacing:-.04em;font-size:22px}.brand span{color:var(--green)}.nav-links{display:flex;gap:31px;align-items:center}.nav-links a{text-decoration:none;font-size:13px;font-weight:700;color:#536473}.nav-links a:hover,.nav-links a:focus{color:var(--green)}.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;color:var(--ink)}
+    section{scroll-margin-top:90px}.hero{padding:95px 0 90px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}.eyebrow{text-transform:uppercase;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.19em;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:2px;background:var(--green)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(44px,6.5vw,76px);letter-spacing:-.065em;line-height:1.06;margin:23px 0}h1 span{color:var(--green)}.hero-copy{max-width:520px;color:var(--muted);font-size:17px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:0 22px;border:1px solid var(--green);border-radius:7px;background:var(--green);color:white;text-decoration:none;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#174d40}.button.secondary{background:transparent;color:var(--green)}.button.secondary:hover{background:var(--pale)}.hero-note{margin:30px 0 0;color:#87958f;font-size:12px}.hero-visual{position:relative}.portrait-frame{height:410px;border-radius:12px;background:linear-gradient(145deg,#d8e9e1,#b7d4c7);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#4e806e}.portrait-frame:before,.portrait-frame:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.55);border-radius:50%;width:330px;height:330px}.portrait-frame:after{width:250px;height:250px}.portrait-placeholder{text-align:center;z-index:1}.portrait-placeholder .initials{font-size:80px;line-height:1;font-weight:800;letter-spacing:-.08em;opacity:.6}.portrait-placeholder p{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:15px 0 0}.portrait-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}.visual-label{position:absolute;z-index:3;bottom:-19px;left:-25px;background:white;border:1px solid var(--line);box-shadow:var(--shadow);padding:15px 21px;border-radius:8px;font-size:12px;color:var(--muted)}.visual-label strong{display:block;font-size:14px;color:var(--ink)}
+    .section{padding:88px 0}.section-white{background:#fff}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:36px}.section-top h2,.about-copy h2,.contact h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.045em;margin:13px 0 0}.section-top p{max-width:365px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:100px}.about-copy p{color:var(--muted);margin:0 0 17px;font-size:15px}.details{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);padding-top:22px;margin-top:25px}.details small{display:block;text-transform:uppercase;letter-spacing:.12em;color:#91a099;font-size:10px;font-weight:bold}.details strong{font-size:13px}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:25px;box-shadow:var(--shadow)}.skill-number{display:inline-flex;width:37px;height:37px;align-items:center;justify-content:center;border-radius:8px;background:var(--pale);color:var(--green);font-weight:800;font-size:12px}.card h3{font-size:16px;line-height:1.35;margin:20px 0 9px}.card p{font-size:13px;color:var(--muted);margin:0}.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}.project-art{height:190px;background:#dfece7;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.project-art.alt{background:#e5eaf0}.browser-art{width:67%;height:120px;background:#fff;border-radius:7px;box-shadow:0 15px 35px #829b902c;padding:13px}.dots{display:flex;gap:4px}.dots i{width:5px;height:5px;border-radius:50%;background:#aac9b9}.mock-line{height:7px;background:#dbeae3;border-radius:5px;margin-top:13px;width:60%}.mock-line.short{width:35%;background:#9ec3b1}.mock-boxes{display:flex;gap:8px;margin-top:14px}.mock-boxes i{height:39px;flex:1;background:#eef5f1;border-radius:3px}.network-art{display:flex;align-items:center;gap:18px;color:#6f8798}.network-art span{height:48px;width:48px;border:2px solid #9bb0bd;border-radius:8px;display:grid;place-items:center;background:#f7fafb;font-size:11px;font-weight:800}.network-art i{height:2px;width:35px;background:#9bb0bd}.project-content{padding:25px}.tag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:800}.project-content h3{margin:9px 0;font-size:19px}.project-content p{color:var(--muted);font-size:14px;margin:0}.contact{background:var(--dark);color:white;text-align:center;padding:85px 24px}.contact .eyebrow{justify-content:center;color:#a9d6c3}.contact .eyebrow:before{background:#a9d6c3}.contact p{color:#bbcec8;max-width:520px;margin:18px auto 26px;font-size:15px}.contact .button{background:#d6eee2;color:#153c31;border-color:#d6eee2}.contact .button:hover{background:white}footer{background:#102420;color:#a6bbb3;padding:22px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px}.footer-inner a{text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #7fbca2;outline-offset:3px}
+    /* Black background theme */
+    :root{--ink:#f0f5f2;--muted:#adbcb6;--paper:#000;--white:#111;--green:#86cfad;--pale:#19362b;--line:#283c34;--dark:#0c1713;--shadow:0 16px 45px rgba(0,0,0,.25)}
+    .site-header{background:rgba(0,0,0,.96)}
+    .section-white,.card,.project{background:#0c0f0d}
+    .nav-links a{color:#c2d0c9}
+    .button{background:#86cfad;color:#10261d}
+    .button:hover{background:#a5dfc3}
+    .button.secondary{color:#a5dfc3;background:transparent}
+    .button.secondary:hover{background:#19362b}
+    .visual-label{background:#101a15}
+    .contact{background:#101c17}
+    footer{background:#000}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,1120px)}.nav{min-height:66px;flex-wrap:wrap}.menu-toggle{display:block}.nav-links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 0 15px}.nav-links.open{display:flex}.nav-links a{padding:9px 0}.hero{padding:65px 0 75px}.hero-grid{grid-template-columns:1fr;gap:48px}.portrait-frame{height:340px}.visual-label{left:12px}.section{padding:65px 0}.about-grid{grid-template-columns:1fr;gap:25px}.section-top{display:block}.section-top p{margin-top:15px}.skills-grid{grid-template-columns:repeat(2,1fr)}.projects-grid{grid-template-columns:1fr}.footer-inner{flex-direction:column;gap:4px}}
+    @media(max-width:460px){.skills-grid{grid-template-columns:1fr}.details{grid-template-columns:1fr}.portrait-frame{height:300px}.network-art{gap:8px}.network-art i{width:22px}h1{font-size:46px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="wrap nav">
+    <a class="brand" href="#home" aria-label="John Carlo Jucay, home">JC<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
+    <nav id="navigation" class="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Computer Technology Student</div><h1>Hi, I'm John Carlo <span>Jucay.</span></h1><p class="hero-copy">A student with a growing interest in web development and computer systems, turning ideas into working projects.</p><div class="actions"><a class="button" href="#projects">Explore my projects ↗</a><a class="button secondary" href="#contact">Get in touch</a></div><p class="hero-note">BIT Computer Technology &nbsp;·&nbsp; Year 3, Section A</p></div>
+      <div class="hero-visual"><div class="portrait-frame">
+        <div class="portrait-placeholder"><div class="initials">JC</div><p>Your photo goes here</p></div>
+        <!-- TO ADD YOUR PICTURE: put your image beside this file, then remove the comment marks from the line below and change photo.jpg to your image filename. -->
+        <!-- <img src="photo.jpg" alt="Portrait of John Carlo Jucay"> -->
+      </div><div class="visual-label"><strong>John Carlo M. Jucay</strong>Student &amp; aspiring technologist</div></div>
+    </div></section>
+    <section class="section section-white" id="about"><div class="wrap about-grid"><div><div class="eyebrow">A little introduction</div><div class="about-copy"><h2>Curious by nature.<br>Driven to build.</h2></div></div><div class="about-copy"><p>I am a third-year Bachelor of Industrial Technology student majoring in Computer Technology, with a growing interest in web development and computer systems.</p><p>I enjoy solving technical problems and turning ideas into working projects. This portfolio brings together the skills and project ideas I am developing through my studies.</p><div class="details"><div><small>Education</small><strong>BIT, Computer Technology</strong></div><div><small>Year &amp; section</small><strong>BIT CT-3A</strong></div></div></div></div></section>
+    <section class="section" id="skills"><div class="wrap"><div class="section-top"><div><div class="eyebrow">What I can do</div><h2>Skills &amp; strengths.</h2></div><p>A mix of technical fundamentals and practical skills I continue to develop through coursework and collaboration.</p></div><div class="skills-grid">
+      <article class="card"><span class="skill-number">01</span><h3>Web development</h3><p>Building basic web pages using HTML, CSS, and JavaScript.</p></article>
+      <article class="card"><span class="skill-number">02</span><h3>Computer hardware</h3><p>Assembly, troubleshooting, and maintenance of computer hardware.</p></article>
+      <article class="card"><span class="skill-number">03</span><h3>Networking</h3><p>Network setup and basic configuration.</p></article>
+      <article class="card"><span class="skill-number">04</span><h3>Technical documentation</h3><p>Writing clear documentation and technical reports.</p></article>
+      <article class="card"><span class="skill-number">05</span><h3>Problem-solving &amp; teamwork</h3><p>Working through technical challenges together on group projects.</p></article>
+    </div></div></section>
+    <section class="section section-white" id="projects"><div class="wrap"><div class="section-top"><div><div class="eyebrow">Selected work</div><h2>Project ideas.</h2></div><p>Two class project ideas that connect my interests with practical applications.</p></div><div class="projects-grid">
+      <article class="project"><div class="project-art" aria-hidden="true"><div class="browser-art"><div class="dots"><i></i><i></i><i></i></div><div class="mock-line short"></div><div class="mock-line"></div><div class="mock-boxes"><i></i><i></i><i></i></div></div></div><div class="project-content"><span class="tag">Web development · Project idea</span><h3>Personal portfolio website</h3><p>A responsive portfolio website built with HTML, CSS, and JavaScript to present my background, skills, and work.</p></div></article>
+      <article class="project"><div class="project-art alt" aria-hidden="true"><div class="network-art"><span>PC</span><i></i><span>NET</span><i></i><span>PC</span></div></div><div class="project-content"><span class="tag">Networking · Project idea</span><h3>Computer lab network guide</h3><p>A small network setup and troubleshooting documentation project, including a network diagram and a step-by-step maintenance guide.</p></div></article>
+    </div></div></section>
+    <section class="contact" id="contact"><div class="eyebrow">Let's connect</div><h2>Have a question or opportunity?</h2><p>I'm always happy to connect about learning, projects, and opportunities in technology.</p><a class="button" href="mailto:Johnjucay13@gmail.com">Johnjucay13@gmail.com ↗</a></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> John Carlo M. Jucay</span><a href="#home">Back to top ↑</a></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#navigation');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navigation.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.textContent = isOpen ? 'Close ✕' : 'Menu ☰';
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = 'Menu ☰';
+    }));
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
